@@ -1,1 +1,1 @@
-Welcome to the Pi-Music wiki!
+Welcome to the Pimusic wiki!
